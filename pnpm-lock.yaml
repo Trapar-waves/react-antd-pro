@@ -223,8 +223,8 @@ importers:
         version: 5.1.0(@types/react@19.3.3)(immer@11.2.13)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
     devDependencies:
       '@iconify/json':
-        specifier: ^2.2.563
-        version: 2.2.563
+        specifier: ^2.2.564
+        version: 2.2.564
       '@iconify/tailwind4':
         specifier: ^1.2.3
         version: 1.2.3(tailwindcss@4.3.5)
@@ -740,8 +740,8 @@ packages:
   '@iarna/toml@2.2.5':
     resolution: {integrity: sha512-trnsAYxU3xnS1gPHPyU961coFyLkh4gAD/0zQ5mymY4yOZ+CYvsPqUbOFSw0aDM4y0tV7tiFxL/1XfXPNC6IPg==}
 
-  '@iconify/json@2.2.563':
-    resolution: {integrity: sha512-kWI3J+eizpkjJV4U97KrTNe5IEfadSwPATyR/ktfT9db7WhSvsUNMc1+mkX0MkjcVuYHTCmuUwx7BwuJxjmADQ==}
+  '@iconify/json@2.2.564':
+    resolution: {integrity: sha512-S5LfJTXE+2QnPOI9rHZSrxeT4OM38WqjOIS7NTbue3k1xjGsGeZXFHl7e7u+YLFfWAkESYKsAZPdJR7ZKPe0Og==}
 
   '@iconify/tailwind4@1.2.3':
     resolution: {integrity: sha512-z8SKiMHRASJKF/IY//87MF88lcB7ulxh8vlhQXXLWsBkNtOh6ese9R41MyGpQeqXdRvQVt+/fX2glQtHFjQ+MA==}
@@ -5747,7 +5747,7 @@ snapshots:
 
   '@iarna/toml@2.2.5': {}
 
-  '@iconify/json@2.2.563':
+  '@iconify/json@2.2.564':
     dependencies:
       '@iconify/types': 2.0.0
       pathe: 2.0.3
