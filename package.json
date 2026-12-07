@@ -43,7 +43,7 @@
     "@ant-design/pro-components": "^3.1.14-7",
     "@tanstack/react-query": "^5.108.6",
     "@tanstack/react-router": "^1.171.0",
-    "antd": "^6.7.2",
+    "antd": "^6.7.3",
     "axios": "^1.22.0",
     "clsx": "^2.1.1",
     "immer": "^11.2.14",
