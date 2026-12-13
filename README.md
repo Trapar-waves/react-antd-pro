@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/react-antd-pro
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/react-antd-pro)
@@ -7,13 +11,17 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Trapar-waves/react-antd-pro/release.yml)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
----
-
 [中文](./readme/README-CN.md) | [日本語](./readme/README-JP.md) | [Русский язык](./readme/README-RU.md)
 
-> An enterprise application development template based on React 19 and Ant Design Pro 5, integrating TanStack toolchain (Router/Query), Rsbuild build tool, and Tailwind CSS styling solution, focusing on efficient development and type safety.
+> Enterprise React admin template with Ant Design Pro, TanStack Query, and Rsbuild.
 
-![react-antd-pro hero](assets/readme/hero.svg)
+![React Ant Design Pro](assets/readme/hero.svg)
+
+![React Ant Design Pro preview](assets/readme/preview.jpeg)
+
+## 🚀 Live demo
+
+[trapar-waves.github.io/react-antd-pro](https://trapar-waves.github.io/react-antd-pro/)
 
 ![Features](assets/readme/headers/features.svg)
 
@@ -45,30 +53,26 @@ See the [package.json](./package.json) for a full list of dependencies.
 
 ![Getting Started](assets/readme/headers/getting-started.svg)
 
-## Prerequisites
+### Prerequisites
 
-- Node.js (>= 18.x recommended)
-- Package manager (npm, yarn, or pnpm)
+- Node.js >= 24
+- pnpm, npm, or bun
 
 ### Installation
 
-1. Create a new project using the template:
+```bash
+pnpm create trapar-waves
+```
 
-   ```bash
-   pnpm create trapar-waves
-   ```
+Alternative package managers:
 
-2. Navigate to your project directory and install dependencies:
+```bash
+npm create trapar-waves
+pnpm dlx create-trapar-waves
+bunx create-trapar-waves
+```
 
-   ```bash
-   pnpm install
-   ```
-
-3. Start the development server:
-
-   ```bash
-   pnpm dev
-   ```
+Then pick the `react-antd-pro` template, install dependencies with `pnpm install`, and start with `pnpm dev`.
 
 ![Project Structure](assets/readme/headers/project-structure.svg)
 
@@ -92,6 +96,29 @@ See the [package.json](./package.json) for a full list of dependencies.
 └── package.json        # Project dependencies and scripts
 ```
 
+## 🧹 Checklist
+
+- [ ] Update `name` and `description` in `package.json`
+- [ ] Replace the page title and favicon
+- [ ] Change the copyright holder in `LICENSE`
+- [ ] Delete `release.yml` (it publishes to npm) and any `pages.yml` you do not need
+- [ ] Set `BASE_PATH` when deploying under a sub-path
+- [ ] Remove the demo data
+
+## 🧭 Which template?
+
+| Template | Choose it when you need |
+|---|---|
+| React Tailwind | the smallest React + Tailwind base |
+| React Mantine Tailwind | ready-made Mantine components plus Tailwind utilities |
+| React TanStack | type-safe routing and server-state caching |
+| React Ant Design Pro | an enterprise admin or dashboard shell |
+| React Three MapLibre | 3D maps on MapLibre |
+| React VisGL MapLibre | large-scale geospatial visualisation with Deck.gl |
+| Vue Tailwind | a minimal Vue 3 base |
+| CLI Template | a Node CLI with bundling and colored logs |
+| LLM Template | a typed AI app with tests |
+
 ![Contributing](assets/readme/headers/contributing.svg)
 
 Contributions are welcome and greatly appreciated! Please follow these steps to contribute:
@@ -113,5 +140,11 @@ MIT License © 2025 Trapar Waves
 
 ## 🔗 Links
 
-- **Repository:** [https://github.com/Trapar-waves/react-antd-pro](https://github.com/Trapar-waves/react-antd-pro)
-- **Issues:** [https://github.com/Trapar-waves/react-antd-pro/issues](https://github.com/Trapar-waves/react-antd-pro/issues)
+- **Repository:** https://github.com/Trapar-waves/react-antd-pro
+- **Issues:** https://github.com/Trapar-waves/react-antd-pro/issues
+- **Website:** https://trapar-waves.github.io/website/
+- **Docs:** https://trapar-waves.github.io/website/docs/
+
+---
+
+Named after the trapar waves of Eureka Seven — we just build templates that ride them.

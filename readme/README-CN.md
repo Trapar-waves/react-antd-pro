@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/react-antd-pro
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/react-antd-pro)
@@ -7,13 +11,17 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Trapar-waves/react-antd-pro/release.yml)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
----
-
 [English](../README.md) | [日本語](./README-JP.md) | [Русский язык](./README-RU.md)
 
-> 基于 React 19 和 Ant Design Pro 5 的企业级应用开发模板，集成 TanStack 工具链（Router/Query）、Rsbuild 构建工具和 Tailwind CSS 样式方案，专注于高效开发与类型安全。
+> 企业级 React 中后台模板，集成 Ant Design Pro、TanStack Query 与 Rsbuild。
 
-![react-antd-pro hero](../assets/readme/hero.svg)
+![React Ant Design Pro](../assets/readme/hero.svg)
+
+![React Ant Design Pro 预览](../assets/readme/preview.jpeg)
+
+## 🚀 在线演示
+
+[trapar-waves.github.io/react-antd-pro](https://trapar-waves.github.io/react-antd-pro/)
 
 ![Features](../assets/readme/headers/features.svg)
 
@@ -45,30 +53,26 @@
 
 ![Getting Started](../assets/readme/headers/getting-started.svg)
 
-## 前置条件
+### 前置条件
 
-- Node.js（推荐 >= 18.x）
-- 包管理器（npm、yarn 或 pnpm）
+- Node.js >= 24
+- pnpm、npm 或 bun
 
 ### 安装
 
-1. 使用模板创建新项目：
+```bash
+pnpm create trapar-waves
+```
 
-   ```bash
-   pnpm create trapar-waves
-   ```
+其他包管理器：
 
-2. 导航到项目目录并安装依赖：
+```bash
+npm create trapar-waves
+pnpm dlx create-trapar-waves
+bunx create-trapar-waves
+```
 
-   ```bash
-   pnpm install
-   ```
-
-3. 启动开发服务器：
-
-   ```bash
-   pnpm dev
-   ```
+然后在模板列表中选择 `react-antd-pro`，执行 `pnpm install` 安装依赖，再用 `pnpm dev` 启动。
 
 ![Project Structure](../assets/readme/headers/project-structure.svg)
 
@@ -92,6 +96,29 @@
 └── package.json        # 项目依赖和脚本
 ```
 
+## 🧹 使用清单
+
+- [ ] 修改 `package.json` 的 `name` 与 `description`
+- [ ] 替换页面标题与 favicon
+- [ ] 修改 `LICENSE` 中的版权持有人
+- [ ] 删除 `release.yml`（会发布到 npm）与不需要的 `pages.yml`
+- [ ] 部署到子路径时设置 `BASE_PATH`
+- [ ] 清掉示例数据
+
+## 🧭 选哪个
+
+| 模板 | 适用场景 |
+|---|---|
+| React Tailwind | 需要最小的 React + Tailwind 基座 |
+| React Mantine Tailwind | 需要现成的 Mantine 组件与 Tailwind 工具类 |
+| React TanStack | 需要类型安全路由与服务端状态缓存 |
+| React Ant Design Pro | 需要企业级中后台骨架 |
+| React Three MapLibre | 需要基于 MapLibre 的 3D 地图 |
+| React VisGL MapLibre | 需要 Deck.gl 大规模地理可视化 |
+| Vue Tailwind | 需要最小的 Vue 3 基座 |
+| CLI Template | 需要带打包与彩色日志的 Node CLI |
+| LLM Template | 需要带测试的类型化 AI 应用 |
+
 ![Contributing](../assets/readme/headers/contributing.svg)
 
 欢迎贡献，非常感谢！请按照以下步骤贡献：
@@ -113,5 +140,11 @@ MIT License © 2025 Trapar Waves
 
 ## 🔗 链接
 
-- **仓库：** [https://github.com/Trapar-waves/react-antd-pro](https://github.com/Trapar-waves/react-antd-pro)
-- **Issues：** [https://github.com/Trapar-waves/react-antd-pro/issues](https://github.com/Trapar-waves/react-antd-pro/issues)
+- **仓库：** https://github.com/Trapar-waves/react-antd-pro
+- **Issues：** https://github.com/Trapar-waves/react-antd-pro/issues
+- **官网：** https://trapar-waves.github.io/website/
+- **文档：** https://trapar-waves.github.io/website/docs/
+
+---
+
+名字取自《交响诗篇》中的 trapar 波——我们只是造一些能乘上它们的模板。
