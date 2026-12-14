@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@ant-design/pro-components':
         specifier: ^3.1.14-7
-        version: 3.1.14-7(antd@6.7.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 3.1.14-7(antd@6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-query':
         specifier: ^5.108.7
         version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
@@ -195,8 +195,8 @@ importers:
         specifier: ^1.171.0
         version: 1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       antd:
-        specifier: ^6.7.3
-        version: 6.7.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^6.7.4
+        version: 6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       axios:
         specifier: ^1.22.0
         version: 1.22.0(debug@4.4.3)
@@ -2733,8 +2733,8 @@ packages:
     resolution: {integrity: sha512-KwIVkfFfJSSzBmZhDGuTmkhWqTdyB5oNVzzznBJbBZ5bZtHiqSrcugRF0RKJKT4Ss3d7ZrcjnlFVDlQNmtWfWw==}
     engines: {node: '>=14'}
 
-  antd@6.7.3:
-    resolution: {integrity: sha512-jNrCWpwsnRCVqZIgMpL/sVrk+ceXzTZ7/x3MetuqAVjWFsiPbc9QWn16jCGZz2U/Xgq+Lyq+kWzO60+B2Jlf5w==}
+  antd@6.7.4:
+    resolution: {integrity: sha512-M0NVtaZBAweChBV8425omB+2paBnLHE0n/T8ONzVUKEtdz1EZHnWRV2WCH1tIv1GbR6GSOt6xt/cFrG7kJA6MA==}
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -5215,7 +5215,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@ant-design/pro-components@3.1.14-7(antd@6.7.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@ant-design/pro-components@3.1.14-7(antd@6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@ant-design/cssinjs': 2.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@ant-design/cssinjs-utils': 2.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -5232,7 +5232,7 @@ snapshots:
       '@rc-component/table': 1.12.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/util': 1.14.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@umijs/route-utils': 4.0.3
-      antd: 6.7.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      antd: 6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx: 2.1.1
       dayjs: 1.11.23
       lodash-es: 4.18.1
@@ -7681,7 +7681,7 @@ snapshots:
 
   ansis@4.5.0: {}
 
-  antd@6.7.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  antd@6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@ant-design/colors': 8.0.1
       '@ant-design/cssinjs': 2.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -7732,7 +7732,6 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       scroll-into-view-if-needed: 3.2.1
-      throttle-debounce: 5.0.2
     transitivePeerDependencies:
       - date-fns
       - luxon
