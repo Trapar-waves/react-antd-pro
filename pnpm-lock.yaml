@@ -244,8 +244,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))
       '@rsbuild/plugin-typed-css-modules':
-        specifier: ^1.3.1
-        version: 1.3.1(@rsbuild/core@2.3.10)
+        specifier: ^1.3.2
+        version: 1.3.2(@rsbuild/core@2.3.10)
       '@rsdoctor/rspack-plugin':
         specifier: ^1.6.5
         version: 1.6.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))
@@ -1990,8 +1990,8 @@ packages:
       '@rsbuild/core':
         optional: true
 
-  '@rsbuild/plugin-typed-css-modules@1.3.1':
-    resolution: {integrity: sha512-aYtPmekAj+Dn50D0TPxPEOenBJo526DGnObYI/2k8k4PSfFR84y7KRkR14p1mRvxa7mNCNz/xFiVY6m/iv/y5w==}
+  '@rsbuild/plugin-typed-css-modules@1.3.2':
+    resolution: {integrity: sha512-IvCzHCqjyUMhH8zWhQ6RxDru10M713EcoOOVWGDRqQteiovGoBBjEl5qD2hc3roc/edY4rKJhRMrel0z+JIomQ==}
     peerDependencies:
       '@rsbuild/core': ^1.0.0 || ^2.0.0
     peerDependenciesMeta:
@@ -6880,7 +6880,7 @@ snapshots:
     transitivePeerDependencies:
       - '@rspack/core'
 
-  '@rsbuild/plugin-typed-css-modules@1.3.1(@rsbuild/core@2.3.10)':
+  '@rsbuild/plugin-typed-css-modules@1.3.2(@rsbuild/core@2.3.10)':
     optionalDependencies:
       '@rsbuild/core': 2.3.10
 
